@@ -39,9 +39,9 @@
   --overlay-bg: rgba(244,245,248,0.97);
   --score-bar-bg: rgba(255,255,255,0.95);
 }
-
+ 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
+ 
 body {
   background: var(--bg);
   color: var(--text);
@@ -58,7 +58,7 @@ body {
   background-image: radial-gradient(ellipse at 20% 20%, rgba(58,114,196,0.04) 0%, transparent 60%),
                     radial-gradient(ellipse at 80% 80%, rgba(176,122,26,0.04) 0%, transparent 60%);
 }
-
+ 
 /* ══ THEME TOGGLE ═══════════════════════════════════════════ */
 .topbar {
   display: flex; justify-content: flex-end; align-items: center;
@@ -80,7 +80,7 @@ body {
 }
 .theme-btn:hover, .leaderboard-btn:hover { border-color: var(--accent); transform: translateY(-1px); }
 .leaderboard-btn { color: var(--accent2); }
-
+ 
 /* ══ HERO ════════════════════════════════════════════════════ */
 .hero {
   text-align: center;
@@ -118,7 +118,7 @@ body {
 .stat-item { text-align: center; }
 .stat-num { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 700; color: var(--accent); line-height: 1; }
 .stat-label { font-size: 11.5px; color: var(--muted); margin-top: 4px; }
-
+ 
 /* ══ PROGRESS ════════════════════════════════════════════════ */
 .progress-wrap { max-width: 720px; margin: 0 auto; padding: 22px 24px 0; }
 .progress-bar-bg { height: 4px; background: var(--border); border-radius: 4px; margin-bottom: 7px; }
@@ -128,10 +128,10 @@ body {
   transition: width 0.5s cubic-bezier(.4,0,.2,1);
 }
 .progress-text { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); margin-bottom: 24px; }
-
+ 
 /* ══ MAIN ════════════════════════════════════════════════════ */
 .main { max-width: 720px; margin: 0 auto; padding: 22px 24px 100px; }
-
+ 
 /* ══ QUESTION CARD ═══════════════════════════════════════════ */
 .question-card {
   background: var(--card);
@@ -149,7 +149,7 @@ body {
 }
 .question-card.answered::before { opacity: 1; }
 @keyframes fadeUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
-
+ 
 .q-meta { display: flex; align-items: center; gap: 9px; margin-bottom: 13px; flex-wrap: wrap; }
 .q-num {
   font-family: 'Playfair Display', serif; font-size: 10.5px; font-weight: 700;
@@ -159,7 +159,7 @@ body {
 }
 .q-topic { font-size: 10.5px; color: var(--muted); letter-spacing: 0.9px; text-transform: uppercase; }
 .q-text { font-size: 15px; font-weight: 500; color: var(--text); line-height: 1.6; margin-bottom: 18px; }
-
+ 
 /* ══ OPTIONS ═════════════════════════════════════════════════ */
 .options { display: flex; flex-direction: column; gap: 8.5px; }
 .option-btn {
@@ -183,7 +183,7 @@ body {
 .option-btn.correct .option-letter { background: var(--correct); color: #fff; border-color: var(--correct); }
 .option-btn.wrong { border-color: var(--wrong); background: rgba(224,92,92,0.08); }
 .option-btn.wrong .option-letter { background: var(--wrong); color: #fff; border-color: var(--wrong); }
-
+ 
 .feedback-msg {
   margin-top: 11px; padding: 9px 13px;
   border-radius: 7px; font-size: 12.8px; font-weight: 500;
@@ -192,7 +192,7 @@ body {
 .feedback-msg.show { display: block; animation: fadeUp .3s ease; }
 .feedback-msg.correct-msg { background: rgba(76,175,135,0.1); color: var(--correct); border: 1px solid rgba(76,175,135,0.25); }
 .feedback-msg.wrong-msg { background: rgba(224,92,92,0.1); color: var(--wrong); border: 1px solid rgba(224,92,92,0.25); }
-
+ 
 /* ══ SCORE BAR ═══════════════════════════════════════════════ */
 .score-bar {
   position: sticky; bottom: 0;
@@ -216,7 +216,7 @@ body {
   cursor: pointer; transition: all .2s;
 }
 .reset-btn:hover { background: rgba(232,192,125,0.18); transform: scale(1.02); }
-
+ 
 /* ══ OVERLAY BASE ════════════════════════════════════════════ */
 .overlay {
   display: none; position: fixed; inset: 0;
@@ -226,7 +226,7 @@ body {
   padding: 14px; overflow-y: auto;
 }
 .overlay.show { display: flex; animation: fadeUp .38s ease; }
-
+ 
 /* ══ NAME MODAL ══════════════════════════════════════════════ */
 .name-box {
   background: var(--card); border: 1px solid var(--border);
@@ -257,7 +257,7 @@ body {
   font-size: 14.5px; font-weight: 700; cursor: pointer; transition: opacity .2s;
 }
 .name-btn:hover { opacity: .88; }
-
+ 
 /* ══ RESULT OVERLAY ══════════════════════════════════════════ */
 .result-box {
   background: var(--card); border: 1px solid var(--border);
@@ -282,7 +282,7 @@ body {
 }
 .result-detail { color: var(--muted); font-size: 13px; margin-bottom: 18px; }
 .result-detail span { color: var(--text); font-weight: 600; }
-
+ 
 /* ── CHART AREA ──────────────────────────────────────── */
 .chart-section { margin: 16px 0; }
 .chart-title { font-size: 12.5px; font-weight: 700; color: var(--muted); letter-spacing: 0.9px; text-transform: uppercase; margin-bottom: 11px; }
@@ -292,14 +292,14 @@ body {
 .bar-track { flex: 1; height: 17px; background: var(--border); border-radius: 8px; overflow: hidden; }
 .bar-fill { height: 100%; border-radius: 8px; transition: width 1s cubic-bezier(.4,0,.2,1); }
 .bar-val { font-size: 10.5px; font-weight: 700; color: var(--text); width: 30px; text-align: left; flex-shrink: 0; }
-
+ 
 /* Donut */
 .donut-wrap { display: flex; align-items: center; justify-content: center; gap: 22px; margin: 13px 0; flex-wrap: wrap; }
 .donut-svg { width: 115px; height: 115px; }
 .donut-legend { display: flex; flex-direction: column; gap: 7.5px; text-align: left; }
 .legend-row { display: flex; align-items: center; gap: 7.5px; font-size: 12.5px; }
 .legend-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
-
+ 
 /* ── RECOMMENDATIONS ──────────────────────────────── */
 .rec-section {
   background: var(--surface); border: 1px solid var(--border);
@@ -308,7 +308,7 @@ body {
 .rec-title { font-size: 11.5px; font-weight: 700; color: var(--accent); letter-spacing: 0.9px; text-transform: uppercase; margin-bottom: 9px; }
 .rec-item { display: flex; align-items: flex-start; gap: 9px; margin-bottom: 6.5px; font-size: 12.5px; color: var(--text); }
 .rec-icon { flex-shrink: 0; font-size: 14.5px; margin-top: 1px; }
-
+ 
 .divider { height: 1px; background: var(--border); margin: 15px 0; }
 .result-actions { display: flex; gap: 9px; }
 .result-btn {
@@ -319,7 +319,7 @@ body {
 .result-btn.primary { background: linear-gradient(135deg, var(--accent2), var(--accent)); color: #0e0f13; }
 .result-btn.secondary { background: var(--surface); border: 1.5px solid var(--border); color: var(--text); }
 .result-btn:hover { opacity: .88; transform: translateY(-1px); }
-
+ 
 /* ══ LEADERBOARD OVERLAY ════════════════════════════════════ */
 .lb-box {
   background: var(--card); border: 1px solid var(--border);
@@ -337,7 +337,7 @@ body {
 .lb-title { font-family: 'Playfair Display', serif; font-size: 1.45rem; font-weight: 900; color: var(--accent); }
 .lb-close { background: var(--surface); border: 1px solid var(--border); border-radius: 7px; padding: 6px 13px; cursor: pointer; color: var(--text); font-size: 12.5px; font-family: 'DM Sans', sans-serif; }
 .lb-close:hover { border-color: var(--wrong); color: var(--wrong); }
-
+ 
 .lb-table { width: 100%; border-collapse: collapse; }
 .lb-table th { font-size: 10.5px; font-weight: 700; color: var(--muted); letter-spacing: 0.9px; text-transform: uppercase; padding: 0 7px 9px; text-align: left; border-bottom: 1px solid var(--border); }
 .lb-table td { padding: 9px 7px; font-size: 13.5px; border-bottom: 1px solid var(--border); }
@@ -349,7 +349,7 @@ body {
   font-size: 11.5px; font-weight: 700;
 }
 .lb-empty { text-align: center; color: var(--muted); padding: 30px; font-size: 13.5px; }
-
+ 
 /* ══ CONFETTI ═══════════════════════════════════════════════ */
 .confetti-container {
   position: fixed; inset: 0; pointer-events: none; z-index: 9999; overflow: hidden;
@@ -364,7 +364,7 @@ body {
 @keyframes confetti-fall {
   to { transform: translateY(100vh) rotate(720deg); opacity: 0; }
 }
-
+ 
 /* ══ FOOTER ════════════════════════════════════════════════ */
 footer {
   border-top: 1px solid var(--border);
@@ -374,7 +374,7 @@ footer {
 .footer-brand { font-family: 'Playfair Display', serif; font-size: 1.02rem; font-weight: 700; color: var(--accent); margin-bottom: 6px; }
 .footer-sub { font-size: 11.5px; color: var(--muted); line-height: 1.6; }
 .footer-divider { width: 56px; height: 1px; background: var(--border); margin: 11px auto; }
-
+ 
 @media (max-width: 600px) {
   .question-card { padding: 19px 15px; }
   .score-bar { gap: 13px; }
@@ -385,15 +385,15 @@ footer {
 </style>
 </head>
 <body>
-
+ 
 <div class="confetti-container" id="confettiContainer"></div>
-
+ 
 <!-- TOPBAR -->
 <div class="topbar">
   <button class="leaderboard-btn" onclick="openLB()">🏆 Reyting</button>
   <button class="theme-btn" id="themeToggle" onclick="toggleTheme()">🌙 Tun rejimi</button>
 </div>
-
+ 
 <!-- HERO -->
 <div class="hero">
   <div class="hero-badge">📚 Imtihon Tayyorlash</div>
@@ -405,7 +405,7 @@ footer {
     <div class="stat-item"><div class="stat-num">4</div><div class="stat-label">Variant</div></div>
   </div>
 </div>
-
+ 
 <!-- PROGRESS -->
 <div class="progress-wrap">
   <div class="progress-bar-bg"><div class="progress-bar-fill" id="progressFill" style="width:0%"></div></div>
@@ -414,10 +414,10 @@ footer {
     <span id="progressPct">0%</span>
   </div>
 </div>
-
+ 
 <!-- QUESTIONS -->
 <div class="main" id="questionList"></div>
-
+ 
 <!-- SCORE BAR -->
 <div class="score-bar">
   <div class="score-item"><div class="score-num s-correct" id="sCorrect">0</div><div class="score-label">✓ To'g'ri</div></div>
@@ -425,7 +425,7 @@ footer {
   <div class="score-item"><div class="score-num s-remain" id="sRemain">60</div><div class="score-label">◎ Qolgan</div></div>
   <button class="reset-btn" onclick="resetQuiz()">↺ Qayta</button>
 </div>
-
+ 
 <!-- NAME MODAL -->
 <div class="overlay" id="nameOverlay">
   <div class="name-box">
@@ -436,7 +436,7 @@ footer {
     <button class="name-btn" onclick="saveName()">Natijani ko'rish →</button>
   </div>
 </div>
-
+ 
 <!-- RESULT OVERLAY -->
 <div class="overlay" id="resultOverlay">
   <div class="result-box">
@@ -445,7 +445,7 @@ footer {
     <div class="result-name" id="resName"></div>
     <div class="result-score-big" id="resScore">0/60</div>
     <div class="result-detail" id="resDetail"></div>
-
+ 
     <!-- DONUT CHART -->
     <div class="chart-section">
       <div class="chart-title">Umumiy natija</div>
@@ -468,19 +468,19 @@ footer {
         </div>
       </div>
     </div>
-
+ 
     <!-- BAR CHART BY TOPIC -->
     <div class="chart-section">
       <div class="chart-title">Fanlar bo'yicha natija</div>
       <div class="bar-chart" id="barChart"></div>
     </div>
-
+ 
     <!-- RECOMMENDATIONS -->
     <div class="rec-section">
       <div class="rec-title">💡 Tavsiyalar</div>
       <div id="recList"></div>
     </div>
-
+ 
     <div class="divider"></div>
     <div class="result-actions">
       <button class="result-btn secondary" onclick="openLB()">🏆 Reytingni ko'r</button>
@@ -488,7 +488,7 @@ footer {
     </div>
   </div>
 </div>
-
+ 
 <!-- LEADERBOARD OVERLAY -->
 <div class="overlay" id="lbOverlay">
   <div class="lb-box">
@@ -499,7 +499,7 @@ footer {
     <div id="lbContent"></div>
   </div>
 </div>
-
+ 
 <!-- FOOTER -->
 <footer>
   <div class="footer-brand">Iftikhor Software Solutions Inc.</div>
@@ -507,7 +507,7 @@ footer {
   <div class="footer-sub">© 2026 Iftikhor Software Solutions Inc. Barcha huquqlar himoyalangan.<br>
   Bu platforma ta'lim maqsadlarida yaratilgan va innovatsion dasturiy yechimlar bilan ta'minlangan.</div>
 </footer>
-
+ 
 <script>
 // ══════════════════════════════════════════════════════════════════
 //  THEME
@@ -524,7 +524,7 @@ function toggleTheme() {
   document.documentElement.setAttribute('data-theme', saved);
   document.getElementById('themeToggle').textContent = saved === 'dark' ? '☀️ Kun rejimi' : '🌙 Tun rejimi';
 })();
-
+ 
 // ══════════════════════════════════════════════════════════════════
 //  RAW QUESTIONS (60+ from all 3 files)
 // ══════════════════════════════════════════════════════════════════
@@ -550,7 +550,7 @@ const RAW = [
   {topic:"Turizm Loyihasini Boshqarish",q:"WBS (Work Breakdown Structure)ning asosiy vazifasi qaysi?",opts:["Ishlarni ierarxik tarzda bo'lib, ko'lamni boshqariladigan paketlarga ajratadi","Faqat jamoa a'zolarining telefon raqamlarini bir jadvalga yig'ib beradi","Faqat reklama kanallari bo'yicha postlar sonini sanab chiqadi","Faqat smetadagi xarajatlarni kutilgan foyda bilan almashtirib ko'rsatadi"]},
   {topic:"Turizm Loyihasini Boshqarish",q:"'Critical path' nimani bildiradi?",opts:["Loyihaning minimal davomiyligini belgilovchi eng uzun bog'liq vazifalar zanjiri","Faqat eng ko'p pul sarflanadigan xarajat bandlari ro'yxati","Faqat turistlar oqimi eng yuqori bo'ladigan mavsumiy davr","Faqat reklama kampaniyasi postlarining haftalik rejalari"]},
   {topic:"Turizm Loyihasini Boshqarish",q:"'Float/Slack' nimani anglatadi?",opts:["Kritik bo'lmagan vazifalarda kechikish mumkin bo'lgan vaqt zaxirasi","Har doim kritik yo'l vazifalariga qo'shiladigan majburiy vaqt","Faqat xarajatlarni kamaytirish uchun budjetdan ajratiladigan pul","Faqat turistlar uchun bepul bonus xizmatlar ro'yxati"]},
-
+ 
   // MENEJMENT - 20 savollar  
   {topic:"Menejmentga Kirish",q:"Menejment fanining predmeti sifatida nima o'rganiladi?",opts:["Tashkilotlarda boshqaruv jarayoni va uni amalga oshirish mexanizmlari","Mahsulotni texnik ishlab chiqish","Soliq tizimini yuritish","Valyuta kurslarini belgilash"]},
   {topic:"Menejmentga Kirish",q:"Menejmentning obyekti asosan nimalardan iborat?",opts:["Tashkilot, jamoa va boshqariladigan tizimlar","Tovarlarning fizik xususiyatlari","Faqat davlat budjeti","Faqat tabiiy resurslar"]},
@@ -572,7 +572,7 @@ const RAW = [
   {topic:"Menejmentga Kirish",q:"A. Maslouning ehtiyojlar ierarxiyasida eng yuqori darajadagi ehtiyoj qaysi?",opts:["O'z-o'zini amalga oshirish","Fiziologik ehtiyoj","Xavfsizlik","Ijtimoiy ehtiyoj"]},
   {topic:"Menejmentga Kirish",q:"'McGregor X va Y' nazariyasida X nazariyasiga ko'ra xodim:",opts:["Ishdan qochadi, nazorat va majburlash zarur","Ishni sevadi va o'z-o'zini boshqaradi","Faqat ijodiy ishlaydi","Har doim rahbarsiz ishlaydi"]},
   {topic:"Menejmentga Kirish",q:"Nazorat jarayonining asosiy bosqichlari:",opts:["Mezon belgilash, o'lchash, taqqoslash, tuzatish","Faqat hisobot yozish","Faqat xodimlarni baholash","Faqat moliyaviy audit"]},
-
+ 
   // MADANIYAT - 20 savollar
   {topic:"Madaniyatlararo Muloqot",q:"'Madaniyatlararo muloqot' fanining asosiy maqsadi nima?",opts:["Turli madaniyatlar o'rtasidagi aloqalarni o'rganish","O'z madaniyatini boshqalarga majburan o'rgatish","Madaniyatlarni birlashtirish","Maktabda faqat bitta madaniyatni o'rgatish"]},
   {topic:"Madaniyatlararo Muloqot",q:"Madaniyatlararo muloqotda o'zaro hurmat qanday ahamiyatga ega?",opts:["U ijobiy munosabatlarni rivojlantiradi","U muammolarni yanada kuchaytiradi","U faqat bir madaniyatni afzal ko'radi","U hech qanday ahamiyatga ega emas"]},
@@ -595,7 +595,7 @@ const RAW = [
   {topic:"Madaniyatlararo Muloqot",q:"Insonning axloqiy qadriyatlari qaysi nuqtai nazardan ko'rib chiqiladi?",opts:["Falsafiy nuqtai nazardan","Biologik nuqtai nazardan","Psixologik nuqtai nazardan","Ijtimoiy nuqtai nazardan"]},
   {topic:"Madaniyatlararo Muloqot",q:"Evolyusiya nuqtai nazaridan insonning mohiyatini qanday tushunish mumkin?",opts:["Inson jismoniy va ruhiy jihatdan rivojlangan","Inson tabiatdan ajralgan","Inson faqat ijtimoiy munosabatlarda yashaydi","Insonning mohiyati faqat madaniyatda"]},
 ];
-
+ 
 // ══════════════════════════════════════════════════════════════════
 //  UTILITIES
 // ══════════════════════════════════════════════════════════════════
@@ -607,7 +607,7 @@ function shuffle(arr) {
   }
   return a;
 }
-
+ 
 // ══════════════════════════════════════════════════════════════════
 //  STATE
 // ══════════════════════════════════════════════════════════════════
@@ -615,9 +615,9 @@ let questions = [];
 let answered = 0, correct = 0, wrong = 0;
 let currentUserName = '';
 let topicStats = {};
-
+ 
 const LETTER_LABELS = ['A', 'B', 'C', 'D'];
-
+ 
 function buildQuestions() {
   const shuffledQ = shuffle(RAW);
   topicStats = {};
@@ -629,7 +629,7 @@ function buildQuestions() {
     return { ...q, correctAnswer, shuffledOpts, index: idx + 1, done: false };
   });
 }
-
+ 
 // ══════════════════════════════════════════════════════════════════
 //  RENDER QUESTIONS
 // ══════════════════════════════════════════════════════════════════
@@ -661,7 +661,7 @@ function render() {
     list.appendChild(card);
   });
 }
-
+ 
 // ══════════════════════════════════════════════════════════════════
 //  ANSWER LOGIC
 // ══════════════════════════════════════════════════════════════════
@@ -697,7 +697,7 @@ function answer(qi, oi) {
     }, 800);
   }
 }
-
+ 
 function updateStats() {
   document.getElementById('sCorrect').textContent = correct;
   document.getElementById('sWrong').textContent = wrong;
@@ -707,7 +707,7 @@ function updateStats() {
   document.getElementById('progressLeft').textContent = `${answered} / ${questions.length} javob berildi`;
   document.getElementById('progressPct').textContent = pct + '%';
 }
-
+ 
 // ══════════════════════════════════════════════════════════════════
 //  NAME MODAL → RESULT
 // ══════════════════════════════════════════════════════════════════
@@ -723,7 +723,7 @@ function saveName() {
   saveToLeaderboard(name, correct, questions.length);
   showResult();
 }
-
+ 
 // ══════════════════════════════════════════════════════════════════
 //  CONFETTI ANIMATION
 // ══════════════════════════════════════════════════════════════════
@@ -742,14 +742,14 @@ function launchConfetti() {
   }
   setTimeout(() => { container.innerHTML = ''; }, 4000);
 }
-
+ 
 // ══════════════════════════════════════════════════════════════════
 //  RESULT OVERLAY with CHARTS & RECOMMENDATIONS
 // ══════════════════════════════════════════════════════════════════
 function showResult() {
   const pct = Math.round((correct / questions.length) * 100);
   const overlay = document.getElementById('resultOverlay');
-
+ 
   // Title & Name - CONGRATULATIONS for 40+ correct
   const isExcellent = correct >= 40;
   if (isExcellent) {
@@ -766,11 +766,11 @@ function showResult() {
     document.getElementById('resTitle').textContent = 'Natijangiz';
     document.getElementById('resName').textContent = currentUserName;
   }
-
+ 
   document.getElementById('resScore').textContent = `${correct}/${questions.length}`;
   document.getElementById('resDetail').innerHTML =
     `To'g'ri: <span>${correct}</span> &nbsp;|&nbsp; Noto'g'ri: <span>${wrong}</span> &nbsp;|&nbsp; Foiz: <span>${pct}%</span>`;
-
+ 
   // Donut Chart
   const circumference = 2 * Math.PI * 48;
   const correctArc = (correct / questions.length) * circumference;
@@ -782,7 +782,7 @@ function showResult() {
   document.getElementById('lgCorrect').textContent = `${correct} to'g'ri`;
   document.getElementById('lgWrong').textContent = `${wrong} noto'g'ri`;
   document.getElementById('lgPct').textContent = `${pct}% ball`;
-
+ 
   // Bar Chart by Topic
   const barChart = document.getElementById('barChart');
   barChart.innerHTML = '';
@@ -800,7 +800,7 @@ function showResult() {
     `;
     barChart.appendChild(row);
   });
-
+ 
   // Recommendations
   const recList = document.getElementById('recList');
   recList.innerHTML = '';
@@ -811,10 +811,10 @@ function showResult() {
     item.innerHTML = `<div class="rec-icon">${r.icon}</div><div>${r.text}</div>`;
     recList.appendChild(item);
   });
-
+ 
   overlay.classList.add('show');
 }
-
+ 
 function generateRecommendations(pct, correctCount) {
   if (correctCount >= 40) return [
     { icon: '🌟', text: 'A\'lo natija! Bilimlaringiz juda mustahkam va sifatli.' },
@@ -838,7 +838,7 @@ function generateRecommendations(pct, correctCount) {
     { icon: '🔄', text: 'Doimiy takrorlash, mashq qilish va testlarni qayta yechish kalit omildir.' }
   ];
 }
-
+ 
 // ══════════════════════════════════════════════════════════════════
 //  LEADERBOARD (localStorage)
 // ══════════════════════════════════════════════════════════════════
@@ -853,7 +853,7 @@ function saveToLeaderboard(name, score, total) {
   lb.sort((a, b) => b.score - a.score || b.pct - a.pct);
   localStorage.setItem('quiz-leaderboard', JSON.stringify(lb));
 }
-
+ 
 function openLB() {
   const lb = JSON.parse(localStorage.getItem('quiz-leaderboard') || '[]');
   const content = document.getElementById('lbContent');
@@ -879,11 +879,11 @@ function openLB() {
   document.getElementById('resultOverlay').classList.remove('show');
   document.getElementById('lbOverlay').classList.add('show');
 }
-
+ 
 function closeLB() {
   document.getElementById('lbOverlay').classList.remove('show');
 }
-
+ 
 // ══════════════════════════════════════════════════════════════════
 //  RESET QUIZ
 // ══════════════════════════════════════════════════════════════════
@@ -898,7 +898,7 @@ function resetQuiz() {
   render();
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
-
+ 
 // ══════════════════════════════════════════════════════════════════
 //  INIT
 // ══════════════════════════════════════════════════════════════════
